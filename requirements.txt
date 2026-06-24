@@ -1,0 +1,6 @@
+pdfplumber
+requests
+konlpy
+torch
+wordcloud
+matplotlib
